@@ -25,4 +25,8 @@
 <td><h3><a href="https://wqyorxyq.github.io/projects/hangzhou-metro/">Hangzhou Metro Ticketing</a></h3><b>杭州地铁自助购票模拟器</b><br>Java Swing metro ticketing simulator with station selection, fares, simulated payment and change.<br><br>
 <code>Java</code> <code>Swing</code> <code>Java2D</code><br><br>
 <a href="https://wqyorxyq.github.io/projects/hangzhou-metro/">项目主页</a> · <a href="https://github.com/wqyorxyq/hangzhou-metro-ticket-system">代码</a></td></tr>
+<tr><td width="45%"><a href="https://wqyorxyq.github.io/projects/roast-my-plate/"><img src="https://raw.githubusercontent.com/wqyorxyq/wqyorxyq.github.io/main/assets/roastmyplate.png" alt="Roast My Plate"></a></td>
+<td><h3><a href="https://wqyorxyq.github.io/projects/roast-my-plate/">Roast My Plate</a></h3><b>美食吐槽 App 设计</b><br>A food-roast app concept, from user interviews to a clickable mobile prototype.<br><br>
+<code>UX</code> <code>Figma</code> <code>User Research</code><br><br>
+<a href="https://wqyorxyq.github.io/projects/roast-my-plate/">项目主页</a> · <a href="https://github.com/wqyorxyq/roast-my-plate">项目资料</a></td></tr>
 </table>
